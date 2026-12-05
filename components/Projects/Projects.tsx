@@ -35,6 +35,17 @@ export default function Projects() {
         "https://github.com/Sayuminahettiarachchi/telecom-churn-prediction",
      live: "#",
     },
+
+
+    {
+      image: "/projects/Palm_Reading.png",
+      title: "AI-Powered Palm Reading System",
+      type: "COMPUTER VISION / IMAGE PROCESSING / GENERATIVE AI",
+      github:
+        "YOUR_GITHUB_REPOSITORY_LINK",
+      live: "#",
+    },
+
   ];
 
   return (
